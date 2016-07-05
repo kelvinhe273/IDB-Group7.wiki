@@ -1,6 +1,3 @@
-1. <a href="#name">Group Name</a>
-2. <a href="#members">Group Members</a>
-
 <a name="name"/>
 ### Group Name
 IDB-Group 7
