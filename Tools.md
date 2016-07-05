@@ -12,7 +12,8 @@ For our __init__.py we first had to import:
     
 and set our app to initialize. To actually route the pages, we basically had to do:
    `@app.route ( '/' )`
-   `def homepage ():
+   `
+    def homepage ():
 
         return render_template('index.html')`
     
