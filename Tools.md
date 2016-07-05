@@ -24,7 +24,9 @@ We defined each function for each page we had.
 `return render_template('index.html')` returns the html page that we have in the template directory so the server knew which page to load.
 
 ### SQLAlchemy
-		
+Utilizing the SQLAlchemy framework we were able to create a relational representation of our data model with a python interface. SQLAlchemy provides both a sql interface as well as an object relational mapper that, when combined, provide a simple way to program with objects but be connected to a sql based db.
+**Defining the models:**
+The SQLAlchemy framework provides methods for defining both relationships and attributes. We also define the __init__ and __repr__ methods to be able to create new instances as well as get string representations of the data.
 ## Embedding media services		
 ### Images	
 To embed images to our web application, we took advantage of the built in `<img>` tag. This allows you to choose a source file or url to display the image using `<img src="URL OR FILE PATH/NAME">`. Our directories were set up using the built in "static" folder that Flask has and putting our images there. Our basic file pathing to our images was `"static/IMAGE_NAME_HERE.imagetype"`.
