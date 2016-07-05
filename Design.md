@@ -64,3 +64,35 @@ To obtain a list of all the stock companies, request the URL: `http://downingjon
             },
         ]            
     }
+
+
+### Location Requests
+To obtain a list of all the locations, request the URL: `http://downingjones.me/api/locations`, this will return a JSON body of information of all our locations, something like this:
+
+    {
+        "locations": 
+        [
+            {
+                "location": USA,
+                "capital": Washington, D.C.,
+                "exchange": NASDAQ,
+                "currency": US Dollars,
+                "GDP (Nominal)": $18.558 trillion 
+                
+            },
+            {
+                "location": France,
+                "capital": Paris,
+                "exchange": PAR,
+                "currency": Euro,
+                "GDP (Nominal)": $2.647 trillion
+            },
+            {
+                "location": United Kingdom,
+                "capital": London,
+                "exchange": LSE,
+                "currency": Pound sterling,
+                "GDP (Nominal)": $2.849 trillion
+            },
+        ]            
+    }
