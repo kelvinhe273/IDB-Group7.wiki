@@ -2,5 +2,6 @@
 Our domain URL was provided by Namecheap. Their offer is free for a year to any college student. Our domain URL is downingjones.me. However, we are not using namecheap's servers to host our website. Therefore, within domain details, we set the name servers to Digital Ocean's servers.
 ![](http://i.imgur.com/kMb8iL2.png)
 
-## Digital Ocean		
+## Digital Ocean
+DigitalOcean is a cloud infrastructure provider. As part of the github student pack, our team was able to get 50$ of credit. DigitalOcean's servers only use SSD's, no spinning disks. We first decided to get a 40$ one month subscription to a server which has 4GB of memory, and 60GB of storage. However, after an incident where one of our team members deleted the whole server by mistake, we decided to downgrade to what is now our current setup,  a 20$ server which has 2GB memory and 40GB of SSD storage. DigitalOcean provides an amazing interface, their website is interactive in a way that shows their mastery of front end development.		
 For Digital Ocean we followed the step by step guide that our TA Aseal Yousuf put up on Canvas discussion pages. Basically we first had to make an account and log in and gave it a name from a url we got from namecheap.com. We access the server by ssh and doing `ssh root@OUR_IP_ADDRESS` and updated our server using `sudo apt­ get update` and `sudo apt ­get upgrade`. We also had to stop the SSH to time out quickly by using go into `/etc/ssh` and modify lines to be `ClientAliveInterval 30` and `ClientAliveCountMax 99999` and we were ready to go.
