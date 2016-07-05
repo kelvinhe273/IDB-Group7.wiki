@@ -27,7 +27,7 @@ We defined each function for each page we had.
 Utilizing the SQLAlchemy framework we were able to create a relational representation of our data model with a python interface. SQLAlchemy provides both a sql interface as well as an object relational mapper that, when combined, provide a simple way to program with objects but be connected to a sql based db.
 ### Defining the models:
 The SQLAlchemy framework provides methods for defining both relationships and attributes. We also define the __init__ and __repr__ methods to be able to create new instances as well as get string representations of the data.
-''' python
+
 `class Company(db.Model):`
     `id = db.Column(db.Integer, primary_key=True)`
     `name = db.Column(db.String(80))`
