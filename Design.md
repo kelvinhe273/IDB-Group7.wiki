@@ -4,6 +4,7 @@ Our [Downing Jones API](https://app.apiary.io/downingjones) was created to let o
 ## RESTful API
 Our API is divided into four resource groups, one for each model. Within each resource group, there is currently only one action. Each action includes one response from the server which includes a status code and a body. We only allow the GET request to our four models - stock exchanges, companies, locations, and currencies.
 
+## Requests
 ### Stock Exchange Requests
 To obtain a list of all the stock exchanges, request the URL: `http://downingjones.me/api/stockmarkets`, this will return a JSON body of information of all our stock market exchanges, something like this:
 
@@ -30,6 +31,36 @@ To obtain a list of all the stock exchanges, request the URL: `http://downingjon
                 "currency": Pound sterling,
                 "points": 32.15,
                 "change": -2.46%
+            },
+        ]            
+    }
+
+### Company Requests
+To obtain a list of all the stock companies, request the URL: `http://downingjones.me/api/companies`, this will return a JSON body of information of all our stock market companies, something like this:
+
+    {
+        "companies": 
+        [
+            {
+                "name": Yahoo,
+                "symbol": YHOO,
+                "stock_exchange": NASDAQ,
+                "location": USA,
+                "currency": US Dollars
+            },
+            {
+                "name": Company 2,
+                "symbol": COM2,
+                "stock_exchange": PAR,
+                "location": France,
+                "currency": Euro
+            },
+            {
+                "name": Company 3,
+                "symbol": COM3,
+                "stock_exchange": LSE,
+                "location": Great Britain,
+                "currency": Pound sterling
             },
         ]            
     }
