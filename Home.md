@@ -1,5 +1,5 @@
 # The Downing Jones Stock Database
-Welcome to the Downing Jones Stock Database wiki. Visit our website on [downingjones.me!](http://downingjones.me)
+Welcome to the Downing Jones Stock Database wiki. Visit our website on [downingjones.me](http://downingjones.me)!
 ## Group Name
 IDB-Group 7
 ## Members
