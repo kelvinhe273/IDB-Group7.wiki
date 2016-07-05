@@ -15,7 +15,7 @@ and set our app to initialize. To actually route the pages, we basically had to 
     def homepage ():
 	return render_template('index.html')
     
-@app.route ( '/' ) or @app.route ( '/index.html' ) basically sets the route that is taken after the initial routing to [our website](downingjones.me) to the correct url. 
+@app.route ( '/' ) or @app.route ( '/index.html' ) basically sets the route that is taken after going to [downingjones.me](downingjones.me) to the correct url. 
 
 We defined each function for each page we had. 
 return render_template('index.html') returns the html page that we have in the template directory so the server knew which page to load.
