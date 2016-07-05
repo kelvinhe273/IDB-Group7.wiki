@@ -1,5 +1,5 @@
 ## Downing Jones API	
-Our [Downing Jones API](https://app.apiary.io/downingjones) is documented on [Apiary](https://apiary.io/) to let other software developers to use our data to develop their own software applications. We wanted to make our RESTful API as simple as possible so it could be quickly understood by developers and used as soon as possible. 
+Our [Downing Jones API](https://docs.downingjones.apiary.io) is documented on [Apiary](https://apiary.io/) to let other software developers to use our data to develop their own software applications. We wanted to make our RESTful API as simple as possible so it could be quickly understood by developers and used as soon as possible. 
 
 ## RESTful API
 Our API is divided into four resource groups, one for each model. Within each resource group, there is currently only one action. Each action includes one response from the server which includes a status code and a body. We only allow the GET request to our four models - stock exchanges, companies, locations, and currencies.
