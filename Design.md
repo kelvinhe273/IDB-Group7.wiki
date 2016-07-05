@@ -101,6 +101,7 @@ To obtain a list of all the locations, request the URL: `http://downingjones.me/
     }
 
 ### Currencies Requests
+![](http://i.imgur.com/6PADimy.png)
 To obtain a list of all the currencies, request the URL: `http://downingjones.me/api/currencies`, this will return a JSON body of information of all our currencies, something like this:
 
     {
