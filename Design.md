@@ -96,3 +96,33 @@ To obtain a list of all the locations, request the URL: `http://downingjones.me/
             },
         ]            
     }
+
+### Currencies Requests
+To obtain a list of all the currencies, request the URL: `http://downingjones.me/api/currencies`, this will return a JSON body of information of all our currencies, something like this:
+
+    {
+        "currencies": 
+        [
+            {
+                "name": US Dollars,
+                "currency code": USD
+                "exchange": NASDAQ,
+                "location": USA,
+                "# of official users": 9
+            },
+            {
+                "name": Euro,
+                "currency code": EUR
+                "exchange": PAR,
+                "location": France,
+                "# of official users": 19
+            },            
+            {
+                "name": Pound sterling,
+                "currency code": GBP,
+                "exchange": LSE,
+                "location": Great Britain,
+                "# of official users": 1
+            },
+        ]            
+    }
