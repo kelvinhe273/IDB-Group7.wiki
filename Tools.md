@@ -24,4 +24,4 @@ return render_template('index.html') returns the html page that we have in the t
 		
 ## Embedding media services		
 ### Images	
-To embed images to our web application, we took advantage of the built in <img> tag. This allows you to choose a source file or url to display the image using <img src="URL OR FILE PATH/NAME">. Our directories were set up using the built in "static" folder that Flask has and putting our images there. Our basic file pathing to our images was "static/IMAGE_NAME_HERE.imagetype".
+To embed images to our web application, we took advantage of the built in `<img>` tag. This allows you to choose a source file or url to display the image using <img src="URL OR FILE PATH/NAME">. Our directories were set up using the built in "static" folder that Flask has and putting our images there. Our basic file pathing to our images was "static/IMAGE_NAME_HERE.imagetype".
