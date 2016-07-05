@@ -1,4 +1,6 @@
-# Title Page
+1. <a href="#group">Group Name</a>
+2. <a href="#group">Group Members</a>
+<a name="group" />
 ### Group Name
 IDB-Group 7
 ### Group Members
