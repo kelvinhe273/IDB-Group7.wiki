@@ -1,2 +1,5 @@
 * [Title](https://github.com/kelvinhe273/IDB-Group7/wiki/Home)
 * [Introduction](https://github.com/kelvinhe273/IDB-Group7/wiki/Introduction)
+* [Design](https://github.com/kelvinhe273/IDB-Group7/wiki/Design)
+* [Introduction](https://github.com/kelvinhe273/IDB-Group7/wiki/Introduction)
+* [Introduction](https://github.com/kelvinhe273/IDB-Group7/wiki/Introduction)
