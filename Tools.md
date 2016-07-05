@@ -27,6 +27,28 @@ We defined each function for each page we had.
 Utilizing the SQLAlchemy framework we were able to create a relational representation of our data model with a python interface. SQLAlchemy provides both a sql interface as well as an object relational mapper that, when combined, provide a simple way to program with objects but be connected to a sql based db.
 ### Defining the models:
 The SQLAlchemy framework provides methods for defining both relationships and attributes. We also define the __init__ and __repr__ methods to be able to create new instances as well as get string representations of the data.
+''' python
+class Company(db.Model):
+    id = db.Column(db.Integer, primary_key=True)
+    name = db.Column(db.String(80))
+    symbol = db.Column(db.String(80))
+    location_id = db.Column(db.Integer, db.ForeignKey('location.id'))
+    location = db.relationship('Location', uselist=False)
+    exchange_id = db.Column(db.Integer, db.ForeignKey('exchange.id'))
+    exchange = db.relationship('Exchange', uselist=False)
+    currency_id = db.Column(db.Integer, db.ForeignKey('currency.id'))
+    currency = db.relationship('Currency', uselist=False)
+
+    def __init__(self, name, symbol, location, exchange, currency):
+        self.name = name
+        self.symbol = symbol
+        self.location = location
+        self.exchange = exchange
+        self.currency = currency
+
+    def __repr__(self):
+        return '<Company %r>' % self.name
+
 # Embedding media services		
 ## Images	
 To embed images to our web application, we took advantage of the built in `<img>` tag. This allows you to choose a source file or url to display the image using `<img src="URL OR FILE PATH/NAME">`. Our directories were set up using the built in "static" folder that Flask has and putting our images there. Our basic file pathing to our images was `"static/IMAGE_NAME_HERE.imagetype"`.
