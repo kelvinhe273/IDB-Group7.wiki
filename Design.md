@@ -6,6 +6,7 @@ Our API is divided into four resource groups, one for each model. Within each re
 
 ## Requests
 ### Stock Exchange Requests
+![](http://i.imgur.com/EuhP61J.png)
 To obtain a list of all the stock exchanges, request the URL: `http://downingjones.me/api/stockmarkets`, this will return a JSON body of information of all our stock market exchanges, something like this:
 
     {
@@ -36,6 +37,7 @@ To obtain a list of all the stock exchanges, request the URL: `http://downingjon
     }
 
 ### Company Requests
+![](http://i.imgur.com/v8ygxwB.png)
 To obtain a list of all the stock companies, request the URL: `http://downingjones.me/api/companies`, this will return a JSON body of information of all our stock market companies, something like this:
 
     {
@@ -67,6 +69,7 @@ To obtain a list of all the stock companies, request the URL: `http://downingjon
 
 
 ### Location Requests
+![](http://i.imgur.com/5Ca3Q7s.png)
 To obtain a list of all the locations, request the URL: `http://downingjones.me/api/locations`, this will return a JSON body of information of all our locations, something like this:
 
     {
