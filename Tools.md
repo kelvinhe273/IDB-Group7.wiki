@@ -12,16 +12,16 @@ For our __init__.py we first had to import:
     
 and set our app to initialize. To actually route the pages, we basically had to do:
     `@app.route ( '/' )
-    def homepage ():
+     def homepage ():
 	return render_template('index.html')`
     
-@app.route ( '/' ) or @app.route ( '/index.html' ) basically sets the route that is taken after going to [downingjones.me](downingjones.me) to the correct url. 
+`@app.route ( '/' ) or @app.route ( '/index.html' )` basically sets the route that is taken after going to [downingjones.me](downingjones.me) to the correct url. 
 
 We defined each function for each page we had. 
-return render_template('index.html') returns the html page that we have in the template directory so the server knew which page to load.
+`return render_template('index.html')` returns the html page that we have in the template directory so the server knew which page to load.
 
 ### SQLAlchemy
 		
 ## Embedding media services		
 ### Images	
-To embed images to our web application, we took advantage of the built in `<img>` tag. This allows you to choose a source file or url to display the image using <img src="URL OR FILE PATH/NAME">. Our directories were set up using the built in "static" folder that Flask has and putting our images there. Our basic file pathing to our images was "static/IMAGE_NAME_HERE.imagetype".
+To embed images to our web application, we took advantage of the built in `<img>` tag. This allows you to choose a source file or url to display the image using `<img src="URL OR FILE PATH/NAME">`. Our directories were set up using the built in "static" folder that Flask has and putting our images there. Our basic file pathing to our images was "static/IMAGE_NAME_HERE.imagetype".
