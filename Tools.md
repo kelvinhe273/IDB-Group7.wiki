@@ -28,26 +28,27 @@ Utilizing the SQLAlchemy framework we were able to create a relational represent
 ### Defining the models:
 The SQLAlchemy framework provides methods for defining both relationships and attributes. We also define the __init__ and __repr__ methods to be able to create new instances as well as get string representations of the data.
 ''' python
-class Company(db.Model):
-    id = db.Column(db.Integer, primary_key=True)
-    name = db.Column(db.String(80))
-    symbol = db.Column(db.String(80))
-    location_id = db.Column(db.Integer, db.ForeignKey('location.id'))
-    location = db.relationship('Location', uselist=False)
-    exchange_id = db.Column(db.Integer, db.ForeignKey('exchange.id'))
-    exchange = db.relationship('Exchange', uselist=False)
-    currency_id = db.Column(db.Integer, db.ForeignKey('currency.id'))
-    currency = db.relationship('Currency', uselist=False)
+`class Company(db.Model):`
+    `id = db.Column(db.Integer, primary_key=True)`
+    `name = db.Column(db.String(80))`
+    `symbol = db.Column(db.String(80))`
+    `location_id = db.Column(db.Integer, db.ForeignKey('location.id'))`
+    `location = db.relationship('Location', uselist=False)`
+    `exchange_id = db.Column(db.Integer, db.ForeignKey('exchange.id'))`
+    `exchange = db.relationship('Exchange', uselist=False)`
+    `currency_id = db.Column(db.Integer, db.ForeignKey('currency.id'))`
+    `currency = db.relationship('Currency', uselist=False)`
 
-    def __init__(self, name, symbol, location, exchange, currency):
-        self.name = name
-        self.symbol = symbol
-        self.location = location
-        self.exchange = exchange
-        self.currency = currency
+    `def __init__(self, name, symbol, location, exchange, currency):`
+        `self.name = name`
+        `self.symbol = symbol`
+        `self.location = location`
+        `self.exchange = exchange`
+        `self.currency = currency`
 
-    def __repr__(self):
-        return '<Company %r>' % self.name
+    `def __repr__(self):`
+        `return '<Company %r>' % self.name`
+
 
 # Embedding media services		
 ## Images	
