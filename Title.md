@@ -1,6 +1,4 @@
-# The Downing Jones Stock Database
-
-## Title
+# Title Page
 ### Group Name
 IDB-Group 7
 ### Group Members
