@@ -1,8 +1,10 @@
-1. <a href="#group">Group Name</a>
-2. <a href="#group">Group Members</a>
-<a name="group" />
+1. <a href="#name">Group Name</a>
+2. <a href="#members">Group Members</a>
+
+<a name="name"/>
 ### Group Name
 IDB-Group 7
+<a name="members"/>
 ### Group Members
 Matthew Coleman, Jemin Shin, Saleh Alghusson, Nathan Adams, Sarah Jee, Kelvin He
 
