@@ -1,3 +1,38 @@
+##Database Design
+These are the models for our database design:
+Models: Stock Exchanges, Companies, Currency, Location
+Attributes: 
+    * Stock Market / Exchange:
+        Nasdaq
+        New York Stock Exchange
+        American Stock Exchange
+        LSE
+        FRA
+        GER
+        PAR
+    * Company:
+        type (public/private)
+        Industry
+        Symbol
+        High
+        Low
+        PE
+        PEG
+        EPS
+        Currency
+        Stock Market
+        Location
+        total assets, revenue, exchange, last price, change/change percent, market cap, change YTD
+    * Currency:
+        USD
+        Euro
+        British Pound
+    * Location:
+        The United States
+        Great Britain
+        France
+
+
 ## Downing Jones API	
 Our [Downing Jones API](http://docs.downingjones.apiary.io) is documented on [Apiary](https://apiary.io/) to let other software developers to use our data to develop their own software applications. We wanted to make our RESTful API as simple as possible so it could be quickly understood by developers and used as soon as possible. 
 
