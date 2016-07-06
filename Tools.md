@@ -7,7 +7,7 @@ We made heavy use of the bootstrap framework in order to help organize the layou
 WSGI is the Web Server Gateway Interface. It is used to direct server traffic to the Flask Application.
 
 ## Apache
-Apache is the world's most used web server software. We decided to use to host the web server, since a few of our team members have experience with it. It was already installed on the server when we set it up, so installation wasn't a problem. Apache is simple to use as long as it's set up correctly, it has a nice error logging features, by storing logs of all errors generated and all access requests. Apache uses .conf files to save the machine name, the configuration file looks like:
+Apache is the world's most used web server software. We decided to use it to host the web server, since a few of our team members have experience with it. It was already installed on the server when we set it up, so installation wasn't a problem. Apache is simple to use as long as it's set up correctly, it has a nice error logging features, by storing logs of all errors generated and all access requests. Apache uses .conf files to save the machine name, the configuration file looks like:
 ```html
 <VirtualHost *:80 >
     ServerName downingjones.me
@@ -27,7 +27,7 @@ Apache is the world's most used web server software. We decided to use to host t
     CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 ```
-A diffrent configuration file is needed for each domain or machine name in our domain, thus we 
+A diffrent configuration file is needed for each domain or machine name in our domain, thus we implemented two of these, one for downingjone.me and the other for www.downingjones.me.
 ## Flask	
 To set up Flask and our server, we first followed the guide that our TA Aseal Yousuf (git id: aseal134) put up on a Canvas discussion. We followed along in the guide after we set up DigitalOcean and basically installed a bunch of dependencies such as libapache2, python-pip, virtualenv, and Flask. Before we installed Flask, we had to make directories located in the /var/www/ which hosted our app named "DowningJones." Inside "DowningJones" we had a directory named "static," which held all our images and our css stylesheets. We also had a templates directory that held all our html pages that we created to display our web application.
 
