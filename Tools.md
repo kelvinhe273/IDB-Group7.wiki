@@ -4,7 +4,7 @@ We made heavy use of the bootstrap framework in order to help organize the layou
 	
 # Back-end	
 ## WSGI
-WSGI is the Web Server Gateway Interface. It is used to direct server traffic to the Flask Application.
+WSGI is the Web Server Gateway Interface. It is used to direct server traffic to the Flask Application. The wsgi file add the system path to "/var/www/FlaskApp/"
 
 ## Apache
 Apache is the world's most used web server software. We decided to use it to host the web server, since a few of our team members have experience with it. It was already installed on the server when we set it up, so installation wasn't a problem. Apache is simple to use as long as it's set up correctly, it has a nice error logging features, by storing logs of all errors generated and all access requests. Apache uses .conf files to save the machine name, the configuration file looks like:
