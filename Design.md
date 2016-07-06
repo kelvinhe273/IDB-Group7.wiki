@@ -36,6 +36,8 @@ Attributes:
 This model is represented with the following UML:
 ![](https://s32.postimg.org/95raqxe2t/Screenshot_2016_07_05_21_45_42.png)
 
+As of version 1 of this project (total 3 versions will be developed), the UML is subject to change, although, most probably, only attributes, will be changed if any changes occur.
+
 ## Downing Jones API	
 Our [Downing Jones API](http://docs.downingjones.apiary.io) is documented on [Apiary](https://apiary.io/) to let other software developers to use our data to develop their own software applications. We wanted to make our RESTful API as simple as possible so it could be quickly understood by developers and used as soon as possible. 
 
