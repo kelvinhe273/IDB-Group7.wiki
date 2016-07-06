@@ -1,6 +1,6 @@
 ##Database Design
 These are the models for our database design:
-'''
+```
 Models: Stock Exchanges, Companies, Currency, Location
 Attributes: 
     * Stock Market / Exchange:
@@ -32,7 +32,7 @@ Attributes:
         The United States
         Great Britain
         France
-'''
+```
 
 ## Downing Jones API	
 Our [Downing Jones API](http://docs.downingjones.apiary.io) is documented on [Apiary](https://apiary.io/) to let other software developers to use our data to develop their own software applications. We wanted to make our RESTful API as simple as possible so it could be quickly understood by developers and used as soon as possible. 
