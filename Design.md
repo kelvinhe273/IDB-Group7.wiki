@@ -33,7 +33,8 @@ Attributes:
         Great Britain
         France
 ```
-
+This model is represented with the following UML:
+![](https://postimg.org/image/59dyuxt35/)
 ## Downing Jones API	
 Our [Downing Jones API](http://docs.downingjones.apiary.io) is documented on [Apiary](https://apiary.io/) to let other software developers to use our data to develop their own software applications. We wanted to make our RESTful API as simple as possible so it could be quickly understood by developers and used as soon as possible. 
 
