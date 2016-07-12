@@ -8,10 +8,15 @@ Moreover, the carousel on the main (index) page of the website was from Bootstra
 ```
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ```
-This line of code won't make pictures or other elemnts pan well for mobile, it just will make zooming and doube tapping work without any problems (as far as we know). This line shoud be included in the head of all html files. Or as described in the next section, it can be included in a global html file.
+This line of code won't make pictures or other elements pan well for mobile. However, it will ensure proper rendering and touch zooming work without any problems (as far as we know). This line should be included in the head of all html files. Or as described in the next section, it can be included in a global html file.
 
 ##HTML Files
-To condense the amount of code used, all of the layout html code was put into a single html file named [layout.html](https://github.com/kelvinhe273/IDB-Group7/blob/server/FlaskApp/DowningJones/templates/layout.html)
+To condense the amount of code used, all of the layout html code was put into a single html file named [layout.html](https://github.com/kelvinhe273/IDB-Group7/blob/server/FlaskApp/DowningJones/templates/layout.html). This file is then included in all html files (that wish to include it) by writing the floowing two lines in said html files:
+```
+{% extends "layout.html" %}
+{% block body %}
+```
+This little trick has saved us tons of code writing and maintenance by centralizing many of the stylization options in one place. Since many of these options should be the same for all pages (or most of them on the website). Options like background images and color schemes.
 
 	
 # Back-end	
