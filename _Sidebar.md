@@ -6,7 +6,7 @@
     * [Companies] (https://github.com/kelvinhe273/IDB-Group7/wiki/Companies)
     * [Locations] (https://github.com/kelvinhe273/IDB-Group7/wiki/Locations)
     * [Currencies] (https://github.com/kelvinhe273/IDB-Group7/wiki/Currencies)
-* [API] (https://github.com/kelvinhe273/IDB-Group7/wiki/API)
+ * [API] (https://github.com/kelvinhe273/IDB-Group7/wiki/API)
 * [Tools](https://github.com/kelvinhe273/IDB-Group7/wiki/Tools)
  * [Front End](https://github.com/kelvinhe273/IDB-Group7/wiki/Front-End)
  * [Back End](https://github.com/kelvinhe273/IDB-Group7/wiki/Back-End)
