@@ -3,8 +3,8 @@ Stock exchanges represent the markets where trading occurs. Each exchange has mu
 
 ## Attributes
 ###Location
-Location represents where the stock exchange is located
+Location represents where the stock exchange is located.
 ###Market Cap
-Market Cap represents the market capacity, the total market value of the stock exchanges' shares
+Market Cap represents the market capacity, the total market value of the stock exchanges' shares.
 ###Currency
-Currency represents the currency that the stock exchange uses
+Currency represents the currency that the stock exchange uses.
