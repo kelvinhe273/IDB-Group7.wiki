@@ -1,6 +1,4 @@
 # Front end
-## File Organization
-The document root for the server is in '/var/www/FlaskApp/DowningJones'. All of the files are either in /templates or /static. /templates has all the html files, while /static has everything else, which are the scripts, css files and images.
 
 ## Bootstrap
 Bootstrap is an html, css, javascript framework that can be used as the basis for creating web sites or web applications. We made heavy use of the bootstrap framework in order to help organize the layout of all our html pages. We used the navbar tool on each of the html pages to create the navigation well. We used the Jumbotron and container bootstrap classes to to hold large bits of information in one section of the page. For example, in the company pages, we used a Jumbotron to hold the company graph as well as information about the companies stocks. We also made heavy use of the grid system that is used within the bootstrap framework. This made it easy to display relevant information in a table like manner without having the grid lines of an actual table. All these tools helped enable us to display a nice looking graphical user interface on various sized screens. 
