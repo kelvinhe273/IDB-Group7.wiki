@@ -6,9 +6,9 @@ This project is built for the University of Texas class 'Software Engineering' (
 IDB-Group 7
 
 ## Members
-Matthew Coleman: SQLAlchemy, Front End
-Jemin Shin: SQLAlchemy, Flask
-Saleh Alghusson: Digital Ocean, Flask
-Nathan Adams: APIary, Front End
-Sarah Jee: Digital Ocean, Front End
-Kelvin He: APIary, Front End
+Matthew Coleman: SQLAlchemy, Front End <br />
+Jemin Shin: SQLAlchemy, Flask <br />
+Saleh Alghusson: Digital Ocean, Flask <br />
+Nathan Adams: APIary, Front End <br />
+Sarah Jee: Digital Ocean, Front End <br />
+Kelvin He: APIary, Front End <br />
