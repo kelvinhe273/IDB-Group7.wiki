@@ -33,7 +33,7 @@ Attributes:
         Great Britain
         France
 ```
-This model is represented with the following UML:
+This model is represented with the following UML:                             
 ![](http://i.imgur.com/6nECaX9.png)
 
 As of version 1 of this project (total 3 versions will be developed), the UML is subject to change, although, most probably, only attributes, will be changed if any changes occur.
