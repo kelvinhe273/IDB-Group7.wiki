@@ -1,7 +1,4 @@
-
-
-	
-# Back-end	
+# Back end	
 ## Dependencies
 To set up the server, our team member that was responsible for setting up the back end followed the comprehensive guide provided to our class by the Teachers assistant, Mr. Aseal Yousuf (git id: aseal134) on a discussion post on the class tracker website Canvas. Since that guide was provided to us through a private channel, we unfortunately cannot share it. However, we will try to explain the steps taken to set up the server. We followed along in the guide after we set up DigitalOcean and basically installed the following dependencies: libapache2, python-pip, python3-pip virtualenv, Flask, Flask-SQLAlchemy, Flask-Testing, pylint, coverage, postgresql and postgresql-contrib. by using the commands:
 ```
@@ -9,7 +6,7 @@ apt-get update
 apt-get upgarde
 apt-get install postgresql postgresql-contrib
 ```
-off course the last command is the one used to download the software, the first two are used to re-synchronize the package index files from the their sources and actually install newer versions of the packages you have respectively.
+of course the last command is the one used to download the software, the first two are used to re-synchronize the package index files from the their sources and actually install newer versions of the packages you have respectively.
 
 ##SSH Configuration
 A small change was implemented to the ssh config file in '/etc/ssh/sshd_config', the following two lines were changed:
@@ -26,17 +23,17 @@ logging.basicConfig( stream = sys . stderr )
 sys.path.insert ( 0 , "/var/www/FlaskApp/" )
 from DowningJones import app as application
 ```
-Moreover, WSGI can be enabled by running the following comming with root privilages:
+Moreover, WSGI can be enabled by running the following command with root privileges:
 ```
 a2enmod wsgi
 ```
 
 ## Flask	
-Before we installed Flask, we had to make directories located in the dreictory '/var/www/' named FlaskApp which hosted our app named 'DowningJones' which is another directory, so the path becomes '/var/www/FlaskApp/DowningJones. Inside 'DowningJones' we had a directory named "static," which held all our images and our css stylesheets. We also had a templates directory that held all our html pages that we created to display our web application.
+Before installing, the dependencies and directories listed previously should be set up correctly or else Flask will not run properly. The Document root for the FlaskApp is at '/var/www/FlaskApp' this directory however only has the WSGI file and another directory named 'DowningJones'. Inside 'DowningJones' we had a directory named "static," which held all our images and our css stylesheets. We also had a templates directory that held all our html pages that we created to display our web application.
 
 ## Apache
 Apache is the world's most used web server software. We decided to use it to host the web server, since a few of our team members have experience with it. It was already installed on the server when we set it up, so installation wasn't a problem. Apache is simple to use as long as it's set up correctly, it has a nice error logging features, by storing logs of all errors generated and all access requests. Apache uses .conf files to save the machine name, the configuration file looks like:
-```html
+```
 <VirtualHost  *:80 >
         ServerName downingjones.me
         ServerAlias www.downingjones.me
@@ -63,6 +60,12 @@ with another virtual host block to allow the use of the www prefix:
         ServerAlias www.testdowningjones.me
         Redirect permanent ^/(.*) http://testdowningjones.me/$1
 </VirtualHost>
+```
+
+While outside any virtual host blocks the following lines exist, setting the localhost and the documentroot:
+```
+ServerName localhost
+DocumentRoot /var/www/FlaskApp
 ```
 
 Per this implementation, a different block is needed for each domain or machine name in the domain. Only two of these were implemented, one for downingjone.me and the other for www.downingjones.me. To add more machine names just add another one of these blocks. Moreover, this implementation makes use of regex by telling the server to direct traffic to the correct website (without the www prefix), while still maintaing the desired file by capturing it with (.*). For more about regex check out this amazing [regex tutorial](http://regexone.com/).
