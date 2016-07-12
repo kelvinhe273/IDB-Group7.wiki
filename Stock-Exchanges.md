@@ -3,3 +3,5 @@ Exchanges represent the markets where trading occurs. Each exchange has multiple
 
 ## Attributes
 ###Location
+###Market Cap
+###Currency
