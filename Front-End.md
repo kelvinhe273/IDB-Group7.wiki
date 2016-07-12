@@ -53,3 +53,5 @@ To iterate over all of the rows, we included the loops to iterate over all the r
 html code here
 {% endfor %}
 ```
+
+Whenever we needed certain CSS to be overrule what was already put in by layout.html or /static/style.css, we included "!important" at the end of the CSS declaration to give the rule priority. 
