@@ -21,7 +21,12 @@ This little trick has saved us tons of code writing and maintenance by centraliz
 	
 # Back-end	
 ## WSGI
-WSGI is the Web Server Gateway Interface. It is used to direct server traffic to the Flask Application. The wsgi file add the system path to "/var/www/FlaskApp/"
+WSGI is the Web Server Gateway Interface. It is used to direct server traffic to the Flask Application. The wsgi  file exists in the /var/www/FlaskApp directory and mainly adds the system path to "/var/www/FlaskApp/" by using the following lines of code:
+```
+logging.basicConfig( stream = sys . stderr )
+sys.path.insert ( 0 , "/var/www/FlaskApp/" )
+from DowningJones import app as application
+```
 
 ## Apache
 Apache is the world's most used web server software. We decided to use it to host the web server, since a few of our team members have experience with it. It was already installed on the server when we set it up, so installation wasn't a problem. Apache is simple to use as long as it's set up correctly, it has a nice error logging features, by storing logs of all errors generated and all access requests. Apache uses .conf files to save the machine name, the configuration file looks like:
@@ -54,9 +59,10 @@ with another virtual host block to allow the use of the www prefix:
 </VirtualHost>
 ```
 
-Per this implementation, a different block is needed for each domain or machine name in the domain. Only two of these were implemented, one for downingjone.me and the other for www.downingjones.me. To add more machine names just add another one of these blocks.
+Per this implementation, a different block is needed for each domain or machine name in the domain. Only two of these were implemented, one for downingjone.me and the other for www.downingjones.me. To add more machine names just add another one of these blocks. Moreover, this implementation makes use of regex by telling the server to direct traffic to the correct website (without the www prefix), while still maintaing the desired file by captuirng it with (.*). For more about regex check out this amazing [regex tutorial](http://regexone.com/).
+
 ## Flask	
-To set up Flask and our server, our team member that was responsible for setting up Flask followed the comprehensive guide provided to our class by the Teachers assistant, Aseal Yousuf (git id: aseal134) on a discussion post on the class tracker website Canvas. We followed along in the guide after we set up DigitalOcean and basically installed a bunch of dependencies such as libapache2, python-pip, virtualenv, and Flask. Before we installed Flask, we had to make directories located in the /var/www/ which hosted our app named "DowningJones." Inside "DowningJones" we had a directory named "static," which held all our images and our css stylesheets. We also had a templates directory that held all our html pages that we created to display our web application.
+To set up Flask and our server, our team member that was responsible for setting up the back end followed the comprehensive guide provided to our class by the Teachers assistant, Mr. Aseal Yousuf (git id: aseal134) on a discussion post on the class tracker website Canvas. Since that guide was provided to us through a private channel, we unfortunately cannot share it. However, we will try to explain the steps taken to set up the server. We followed along in the guide after we set up DigitalOcean and basically installed the following dependencies: libapache2, python-pip, python3-pip virtualenv, Flask, Flask-SQLAlchemy, Flask-Testing, pylint, coverage. Before we installed Flask, we had to make directories located in the /var/www/ which hosted our app named "DowningJones." Inside "DowningJones" we had a directory named "static," which held all our images and our css stylesheets. We also had a templates directory that held all our html pages that we created to display our web application.
 
 ##Routing to HTML through Flask
 For our __init__.py we first had to import: 
