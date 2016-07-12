@@ -2,7 +2,7 @@
 * [Introduction](https://github.com/kelvinhe273/IDB-Group7/wiki/Introduction)
 * [Design](https://github.com/kelvinhe273/IDB-Group7/wiki/Design)
  * [Models] (https://github.com/kelvinhe273/IDB-Group7/wiki/Models)
-   * [Stock Exchanges] (https://github.com/kelvinhe273/IDB-Group7/wiki/Exchanges)
+    * [Stock Exchanges] (https://github.com/kelvinhe273/IDB-Group7/wiki/Exchanges)
     * [Companies] (https://github.com/kelvinhe273/IDB-Group7/wiki/Companies)
     * [Currencies] (https://github.com/kelvinhe273/IDB-Group7/wiki/Currencies)
     * [Locations] (https://github.com/kelvinhe273/IDB-Group7/wiki/Locations)
