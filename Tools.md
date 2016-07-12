@@ -1,6 +1,6 @@
 # Front-end
 ## File Organization
-The document root for the server is in /var/www/FlaskApp/DowningJones. All of the files are either in /templates or /static. /templates has all the html files, while /static has everything else, which are the scripts, css files and images.
+The document root for the server is in '/var/www/FlaskApp/DowningJones'. All of the files are either in /templates or /static. /templates has all the html files, while /static has everything else, which are the scripts, css files and images.
 
 ## Bootstrap
 Bootstrap is an html, css, javascript framework that can be used as basis for creating web sites or web applications. We made heavy use of the bootstrap framework in order to help organize the layout of all our html pages. We used the navbar tool on each of the html pages to create the navigation well. We used the Jumbotron and container bootstrap classes to to hold large bits of information in one section of the page. For example, in the company pages, we used a Jumbotron to hold the company graph as well as information about the companies stocks. We also made heavy use of the grid system that is used within the bootstrap framework. This made it easy to display relevant information in a table like manner without having the grid lines of an actual table. All these tools helped enable us to display a nice looking graphical user interface on various sized screens. 
@@ -11,7 +11,7 @@ Moreover, the carousel on the main (index) page of the website was from Bootstra
 This line of code won't make pictures or other elements pan well for mobile. However, it will ensure proper rendering and touch zooming work without any problems (as far as we know). This line should be included in the head of all html files. Or as described in the next section, it can be included in a global html file.
 
 ##HTML Files
-To condense the amount of code used, all of the layout html code was put into a single html file named [layout.html](https://github.com/kelvinhe273/IDB-Group7/blob/server/FlaskApp/DowningJones/templates/layout.html). This file is then included in all html files (that wish to include it) by writing the floowing two lines in said html files:
+To condense the amount of code used, all of the layout html code was put into a single html file named [layout.html](https://github.com/kelvinhe273/IDB-Group7/blob/server/FlaskApp/DowningJones/templates/layout.html). This file is then included in all html files (that wish to include it) by writing the following two lines in said html files:
 ```
 {% extends "layout.html" %}
 {% block body %}
@@ -20,14 +20,34 @@ This little trick has saved us tons of code writing and maintenance by centraliz
 
 	
 # Back-end	
+## Dependencies
+To set up the server, our team member that was responsible for setting up the back end followed the comprehensive guide provided to our class by the Teachers assistant, Mr. Aseal Yousuf (git id: aseal134) on a discussion post on the class tracker website Canvas. Since that guide was provided to us through a private channel, we unfortunately cannot share it. However, we will try to explain the steps taken to set up the server. We followed along in the guide after we set up DigitalOcean and basically installed the following dependencies: libapache2, python-pip, python3-pip virtualenv, Flask, Flask-SQLAlchemy, Flask-Testing, pylint, coverage, postgresql and postgresql-contrib. by using the commands:
+```
+apt-get update
+apt-get upgarde
+apt-get install postgresql postgresql-contrib
+```
+off course the last command is the one used to download the software, the first two are used to re-synchronize the package index files from the their sources and actually install newer versions of the packages you have respectively.
+
+##SSH Configuration
+A small change was implemented to the ssh config file in '/etc/ssh/sshd_config', the following two lines were changed:
+```
+ClientAliveInterval 30
+ClientAliveCountMax 99999
+```
+The first line allows up to 30 users to log into the machine at once, we as a team of six probably will never ssh from more than 10 sources as a max, but this number was arbitrarily set to avoid any possible problems in the future. While the second line is to ensure the connection doesn't max out, this line is very important since a lot of the time, our team tests things on our local machines while leaving the ssh connection open.
+
 ## WSGI
-WSGI is the Web Server Gateway Interface. It is used to direct server traffic to the Flask Application. The wsgi  file exists in the /var/www/FlaskApp directory and mainly adds the system path to "/var/www/FlaskApp/" by using the following lines of code:
+WSGI is the Web Server Gateway Interface. It is used to direct server traffic to the Flask Application. The WSGI  file exists in the '/var/www/FlaskApp' directory and mainly adds the system path to '/var/www/FlaskApp/' by using the following lines of code:
 ```
 logging.basicConfig( stream = sys . stderr )
 sys.path.insert ( 0 , "/var/www/FlaskApp/" )
 from DowningJones import app as application
 ```
-
+Moreover, WSGI can be enabled by running the following comming with root privilages:
+```
+a2enmod wsgi
+```
 ## Apache
 Apache is the world's most used web server software. We decided to use it to host the web server, since a few of our team members have experience with it. It was already installed on the server when we set it up, so installation wasn't a problem. Apache is simple to use as long as it's set up correctly, it has a nice error logging features, by storing logs of all errors generated and all access requests. Apache uses .conf files to save the machine name, the configuration file looks like:
 ```html
@@ -59,10 +79,10 @@ with another virtual host block to allow the use of the www prefix:
 </VirtualHost>
 ```
 
-Per this implementation, a different block is needed for each domain or machine name in the domain. Only two of these were implemented, one for downingjone.me and the other for www.downingjones.me. To add more machine names just add another one of these blocks. Moreover, this implementation makes use of regex by telling the server to direct traffic to the correct website (without the www prefix), while still maintaing the desired file by captuirng it with (.*). For more about regex check out this amazing [regex tutorial](http://regexone.com/).
+Per this implementation, a different block is needed for each domain or machine name in the domain. Only two of these were implemented, one for downingjone.me and the other for www.downingjones.me. To add more machine names just add another one of these blocks. Moreover, this implementation makes use of regex by telling the server to direct traffic to the correct website (without the www prefix), while still maintaing the desired file by capturing it with (.*). For more about regex check out this amazing [regex tutorial](http://regexone.com/).
 
 ## Flask	
-To set up Flask and our server, our team member that was responsible for setting up the back end followed the comprehensive guide provided to our class by the Teachers assistant, Mr. Aseal Yousuf (git id: aseal134) on a discussion post on the class tracker website Canvas. Since that guide was provided to us through a private channel, we unfortunately cannot share it. However, we will try to explain the steps taken to set up the server. We followed along in the guide after we set up DigitalOcean and basically installed the following dependencies: libapache2, python-pip, python3-pip virtualenv, Flask, Flask-SQLAlchemy, Flask-Testing, pylint, coverage. Before we installed Flask, we had to make directories located in the /var/www/ which hosted our app named "DowningJones." Inside "DowningJones" we had a directory named "static," which held all our images and our css stylesheets. We also had a templates directory that held all our html pages that we created to display our web application.
+Before we installed Flask, we had to make directories located in the /var/www/ which hosted our app named 'DowningJones'. Inside 'DowningJones' we had a directory named "static," which held all our images and our css stylesheets. We also had a templates directory that held all our html pages that we created to display our web application.
 
 ##Routing to HTML through Flask
 For our __init__.py we first had to import: 
@@ -110,4 +130,4 @@ class Company(db.Model):
 
 # Embedding media services		
 ## Images	
-To embed images to our web application, we took advantage of the built in `<img>` tag. This allows you to choose a source file or url to display the image using `<img src="URL OR FILE PATH/NAME">`. Our directories were set up using the built in "static" folder that Flask has and putting our images there. Our basic file pathing to our images was `"static/IMAGE_NAME_HERE.imagetype"`.
+To embed images to our web application, we took advantage of the built in `<img>` tag. This allows you to choose a source file or url to display the image using `<img src="URL OR FILE PATH/NAME">`. Our directories were set up using the built in "static" folder that Flask has and putting our images there. Our basic file pathing to our images was `'static/IMAGE_NAME_HERE.imagetype'`.
