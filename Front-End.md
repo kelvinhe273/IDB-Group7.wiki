@@ -8,6 +8,18 @@ Moreover, the carousel on the main (index) page of the website was from Bootstra
 ```
 This line of code won't make pictures or other elements pan well for mobile. However, it will ensure proper rendering and touch zooming work without any problems (as far as we know). This line should be included in the head of all html files. Or as described in the next section, it can be included in a global html file.
 
+For phase 2 of the project, we needed to add pagination to the tables. We imported the BootStrap dataTable library. To handle the searching and sorting of the data tables, the following code was added:
+
+```
+<script>
+  $(document).ready(function() {
+      $('#locationtable').DataTable();
+  } );
+</script>
+```
+
+Also, in this phase we decided to get rid of the use of the jumbotron for each of the team member's bio in the about page. Originally, we had the page formatted as a row with 3 pictures, the next row with 3 jumbotrons containing bios, next row with 3 pictures, and last row with 3 jumbotrons containing bios. When the window size would shrink, all of the jumbotrons would shrink along with it and would end up as skinny long rectangles. Additionally, the same thing would happen on the mobile version of the website because of the smaller screen size. After changing this, when the screen would shrink as well as on the mobile screen, the picture and description of the following team member would be right after the one before it. Now there are only 2 rows with 3 separate columns to display each member's picture and bio. 
+
 ##HTML Files
 To condense the amount of code used, all of the layout html code was put into a single html file named [layout.html](https://github.com/kelvinhe273/IDB-Group7/blob/server/FlaskApp/DowningJones/templates/layout.html). This file is then included in all html files (that wish to include it) by having the files structured like this:
 
@@ -26,4 +38,18 @@ html code here
 ```
 This little trick has saved us tons of code writing and maintenance by centralizing many of the stylization options in one place. Since many of these options should be the same for all pages (or most of them on the website). Options like background images and color schemes.
 
-To 
+To dynamically fill the tables with all the data that we scraped, we added code like so:
+
+locations.html:
+```
+<td>{{ location.iso }}</td>
+```
+This would look at our database's table with the name "location" and search for the "iso column and fill the cell with that information.
+
+To iterate over all of the rows, we included the loops to iterate over all the rows in the database to fill the table like so:
+
+```
+{% for location in locations %}
+html code here
+{% endfor %}
+```
