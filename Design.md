@@ -34,7 +34,7 @@ Attributes:
         France
 ```
 This model is represented with the following UML:
-![](https://s32.postimg.org/95raqxe2t/Screenshot_2016_07_05_21_45_42.png)
+![](http://i.imgur.com/UGRSd1n.png)
 
 As of version 1 of this project (total 3 versions will be developed), the UML is subject to change, although, most probably, only attributes, will be changed if any changes occur.
 
