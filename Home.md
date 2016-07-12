@@ -3,7 +3,7 @@ Welcome to the Downing Jones Stock Database wiki. Visit our website on [downingj
 This project is built for the University of Texas class 'Software Engineering' (CS 373) in the summer session of 2016. Course is taught by [Glenn Downing](https://www.cs.utexas.edu/users/downing/)
 
 ## Group Name
-IDB-Group 7
+IDB-Group 7 (place holder name since we couldn't agree on anything)
 
 ## Members
 **Matthew Coleman:** SQLAlchemy, Front End <br />
