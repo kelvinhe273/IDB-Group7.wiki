@@ -27,3 +27,5 @@ html code here
 {% endblock %}
 ```
 This little trick has saved us tons of code writing and maintenance by centralizing many of the stylization options in one place. Since many of these options should be the same for all pages (or most of them on the website). Options like background images and color schemes.
+
+To 
