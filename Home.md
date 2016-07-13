@@ -7,7 +7,6 @@ IDB-Group 7 (place holder name since we couldn't agree on anything)
 
 ## Members
 **[Matthew Coleman](https://github.com/mdc2010):** SQLAlchemy, Front End <br />
-
 **[Jemin Shin](https://github.com/Dinosaurleg):** SQLAlchemy, Flask <br />
 **[Saleh Alghusson](https://github.com/almto3):** Digital Ocean, Flask <br />
 **[Nathan Adams](https://github.com/xifnathan):** APIary, Front End <br />
