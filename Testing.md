@@ -15,3 +15,5 @@ dev.py, which is the developer version of the run harness changed the last line 
 ```
 app.run(use_reloader=True, debug=True)
 ```
+
+By running local versions of the server, we could all work on our own branches then merge back to the dev branch every time a merge is needed. The only downside to this implementation is that we couldn't run our changes on other devices to test them on, mainly we couldn't see how our changes affect viewing and running on mobile devices, unless we push to the test server and run the new code. To overcome this challenge, we made the front end team work on the same screen and use the same branch, and ran the test server on their branch, since no one else needed to test their code on the test server.
