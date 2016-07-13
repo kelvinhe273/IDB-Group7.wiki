@@ -5,6 +5,9 @@ This project is built for the University of Texas class 'Software Engineering' (
 ## Group Name
 IDB-Group 7 (place holder name since we couldn't agree on anything)
 
+## Website Name
+The idea of Kelvin, a pun on our beloved instructor's name (Glenn Downing) and the Dow Jones Industrial Average.
+
 ## Members
 **[Matthew Coleman](https://github.com/mdc2010):** SQLAlchemy, Front End <br />
 **[Jemin Shin](https://github.com/Dinosaurleg):** SQLAlchemy, Flask <br />
