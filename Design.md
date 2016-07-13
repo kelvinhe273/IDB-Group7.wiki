@@ -1,3 +1,1 @@
-[Models](https://github.com/kelvinhe273/IDB-Group7/wiki/Models)
-
-[API](https://github.com/kelvinhe273/IDB-Group7/wiki/API)
+Models were the very first thing worked on for this project, and thankfully, the design hasn't changed much. Whatever little changes that happened were made to accommodate the lack in availability of free API's that fit our criteria. For more details see [Models](https://github.com/kelvinhe273/IDB-Group7/wiki/Models) & [API](https://github.com/kelvinhe273/IDB-Group7/wiki/API)
