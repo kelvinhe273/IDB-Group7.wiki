@@ -6,6 +6,7 @@ Our API is divided into four resource groups, one for each model. Within each re
 
 ## Requests
 ### Stock Exchange Requests
+![](http://imgur.com/QT49eus)
 To obtain a specific stock exchange, request the URL: `http://downingjones.me/api/exchange/<exchange_id>`, where 'exchange_id' is a number. Requesting this will return a JSON body of information of a specific stock market exchange, something like this:
 
     {
@@ -18,6 +19,7 @@ To obtain a specific stock exchange, request the URL: `http://downingjones.me/ap
     }
 
 ### Company Requests
+![](http://imgur.com/J4ftDJu)
 To obtain a specific company, request the URL: `http://downingjones.me/api/company/<company_id>`, where 'company_id' is a number. Requesting this will return a JSON body of information of a specific company, something like this:
     
     {
@@ -43,7 +45,7 @@ To obtain a specific company, request the URL: `http://downingjones.me/api/compa
 
 
 ### Location Requests
-![](http://i.imgur.com/5Ca3Q7s.png)
+![](http://imgur.com/5vGEAC2)
 To obtain a specific location, request the URL: `http://downingjones.me/api/location/<location_id>`, where 'location_id' is a number. Requesting this will return a JSON body of information of a specific location, something like this:
 
     {
@@ -57,7 +59,7 @@ To obtain a specific location, request the URL: `http://downingjones.me/api/loca
     }
 
 ### Currencies Requests
-![](http://i.imgur.com/6PADimy.png)
+![](http://imgur.com/zOL0MtP)
 To obtain a list of all the currencies, request the URL: `http://downingjones.me/api/currencies`, this will return a JSON body of information of all our currencies, something like this:
 
     {
