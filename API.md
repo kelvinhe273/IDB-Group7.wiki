@@ -6,17 +6,16 @@ Our API is divided into four resource groups, one for each model. Within each re
 
 ## Requests
 ### Stock Exchange Requests
-![](http://i.imgur.com/EuhP61J.png)
-To obtain a list of all the stock exchanges, request the URL: `http://downingjones.me/api/exchange/<exchange_id>`, where <exchange_id> is a number. Requesting this will return a JSON body of information of a specific stock market exchange, something like this:
+To obtain a specific stock exchange, request the URL: `http://downingjones.me/api/exchange/<exchange_id>`, where <exchange_id> is a number. Requesting this will return a JSON body of information of a specific stock market exchange, something like this:
 
-`    {`
-  `"currency": "CAD", `
-  `"id": 1, `
-  `"location": "Toronto, Canada", `
-  `"market_cap": "1,939 billion", `
-  `"name": "Toronto Stock Exchange", `
-  `"name_code": "TOR"`
-    `}`
+    {
+        "currency": "CAD", 
+        "id": 1, 
+        "location": "Toronto, Canada", 
+        "market_cap": "1,939 billion", 
+        "name": "Toronto Stock Exchange", 
+        "name_code": "TOR"
+    }
 
 ### Company Requests
 ![](http://i.imgur.com/v8ygxwB.png)
