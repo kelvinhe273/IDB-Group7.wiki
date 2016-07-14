@@ -60,7 +60,7 @@ To obtain a specific location, request the URL: `http://downingjones.me/api/loca
 
 ### Currencies Requests
 ![](http://i.imgur.com/zOL0MtP.png)
-To obtain a list of all the currencies, request the URL: `http://downingjones.me/api/currencies`, this will return a JSON body of information of all our currencies, something like this:
+To obtain a list of all the currencies, request the URL: `http://downingjones.me/api/currencies/<currencies_id>`, this will return a JSON body of information of a specific currency, something like this:
 
     {
         "currency": "CAD", 
