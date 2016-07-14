@@ -18,35 +18,27 @@ To obtain a specific stock exchange, request the URL: `http://downingjones.me/ap
     }
 
 ### Company Requests
-![](http://i.imgur.com/v8ygxwB.png)
-To obtain a list of all the stock companies, request the URL: `http://downingjones.me/api/companies`, this will return a JSON body of information of all our stock market companies, something like this:
-
-    {
-        "companies": 
-        [
-            {
-                "name": Yahoo,
-                "symbol": YHOO,
-                "stock_exchange": NASDAQ,
-                "location": USA,
-                "currency": US Dollars
-            },
-            {
-                "name": Company 2,
-                "symbol": COM2,
-                "stock_exchange": PAR,
-                "location": France,
-                "currency": Euro
-            },
-            {
-                "name": Company 3,
-                "symbol": COM3,
-                "stock_exchange": LSE,
-                "location": Great Britain,
-                "currency": Pound sterling
-            },
-        ]            
-    }
+To obtain a specific company, request the URL: `http://downingjones.me/api/company/<company_id>`, where 'company_id' is a number. Requesting this will return a JSON body of information of a specific company, something like this:
+{
+    "ask_price": "0.270", 
+    "avg_volume": "26811", 
+    "days_range": "0.205 - 0.205", 
+    "eps": "-0.320", 
+    "exchange": "TOR", 
+    "id": 1, 
+    "location": "Toronto, Canada", 
+    "market_cap": null, 
+    "name": "RARE ELEMENT RESOURCES LTD", 
+    "open_price": "0.205", 
+    "peg": "0.000", 
+    "percent_change": "+0.000%", 
+    "percent_change_fifty": "-20.069%", 
+    "percent_change_twohundred": "-50.749%", 
+    "previous_price": "0.205", 
+    "symbol": "RES.TO", 
+    "volume": "500", 
+    "year_high": "1.310"
+}
 
 
 ### Location Requests
