@@ -6,7 +6,7 @@ Our API is divided into four resource groups, one for each model. Within each re
 
 ## Requests
 ### Stock Exchange Requests
-To obtain a specific stock exchange, request the URL: `http://downingjones.me/api/exchange/<exchange_id>`, where <exchange_id> is a number. Requesting this will return a JSON body of information of a specific stock market exchange, something like this:
+To obtain a specific stock exchange, request the URL: `http://downingjones.me/api/exchange/<exchange_id>`, where 'exchange_id' is a number. Requesting this will return a JSON body of information of a specific stock market exchange, something like this:
 
     {
         "currency": "CAD", 
