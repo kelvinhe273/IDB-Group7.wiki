@@ -44,34 +44,16 @@ To obtain a specific company, request the URL: `http://downingjones.me/api/compa
 
 ### Location Requests
 ![](http://i.imgur.com/5Ca3Q7s.png)
-To obtain a list of all the locations, request the URL: `http://downingjones.me/api/locations`, this will return a JSON body of information of all our locations, something like this:
+To obtain a specific location, request the URL: `http://downingjones.me/api/location/<location_id>`, where 'location_id' is a number. Requesting this will return a JSON body of information of a specific location, something like this:
 
     {
-        "locations": 
-        [
-            {
-                "location": USA,
-                "capital": Washington, D.C.,
-                "exchange": NASDAQ,
-                "currency": US Dollars,
-                "GDP (Nominal)": $18.558 trillion 
-                
-            },
-            {
-                "location": France,
-                "capital": Paris,
-                "exchange": PAR,
-                "currency": Euro,
-                "GDP (Nominal)": $2.647 trillion
-            },
-            {
-                "location": United Kingdom,
-                "capital": London,
-                "exchange": LSE,
-                "currency": Pound sterling,
-                "GDP (Nominal)": $2.849 trillion
-            },
-        ]            
+        "GDP": "1.827 trillion USD", 
+        "capital": "Ottawa", 
+        "currency": "CAD", 
+        "id": 1, 
+        "iso": "CA", 
+        "location": "Toronto Stock Exchange", 
+        "name": "Toronto, Canada"
     }
 
 ### Currencies Requests
