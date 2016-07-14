@@ -19,6 +19,7 @@ To obtain a specific stock exchange, request the URL: `http://downingjones.me/ap
 
 ### Company Requests
 To obtain a specific company, request the URL: `http://downingjones.me/api/company/<company_id>`, where 'company_id' is a number. Requesting this will return a JSON body of information of a specific company, something like this:
+    
     {
         "ask_price": "0.270", 
         "avg_volume": "26811", 
