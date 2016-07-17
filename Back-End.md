@@ -5,7 +5,7 @@ To set up the server, our team member that was responsible for setting up the ba
 apt-get update
 apt-get upgrade
 apt-get install postgresql postgresql-contrib libapache2 
-apt-get python-pip python3-pip virtualenv Flask Flask-SQLAlchemy Flask-Testing
+apt-get install python-pip python3-pip virtualenv Flask Flask-SQLAlchemy Flask-Testing
 
 pip3 install coverage
 pip3 install pylint
