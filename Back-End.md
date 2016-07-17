@@ -1,10 +1,18 @@
 # Back end	
 ## Dependencies
-To set up the server, our team member that was responsible for setting up the back end followed the comprehensive guide provided to our class by the Teachers assistant, Mr. Aseal Yousuf (git id: aseal134) on a discussion post on the class tracker website Canvas. Since that guide was provided to us through a private channel, we unfortunately cannot share it. However, we will try to explain the steps taken to set up the server. We followed along in the guide after we set up DigitalOcean and basically installed the following dependencies: libapache2, python-pip, python3-pip virtualenv, Flask, Flask-SQLAlchemy, Flask-Testing, pylint, coverage, postgresql and postgresql-contrib. by using the commands:
+To set up the server, our team member that was responsible for setting up the back end followed the comprehensive guide provided to our class by the Teachers assistant, Mr. Aseal Yousuf (git id: aseal134) on a discussion post on the class tracker website Canvas. Since that guide was provided to us through a private channel, we unfortunately cannot share it. However, we will try to explain the steps taken to set up the server. We followed along in the guide after we set up DigitalOcean and basically installed the following dependencies:
 ```
 apt-get update
-apt-get upgarde
-apt-get install postgresql postgresql-contrib
+apt-get upgrade
+apt-get install postgresql postgresql-contrib libapache2 
+apt-get python-pip python3-pip virtualenv Flask Flask-SQLAlchemy Flask-Testing
+
+pip3 install coverage
+pip3 install pylint
+pip3 install Flask
+pip3 install Flask-SQLAlchemy
+pip3 install Flask-Testing
+pip3 install requests
 ```
 of course the last command is the one used to download the software, the first two are used to re-synchronize the package index files from the their sources and actually install newer versions of the packages you have respectively.
 
