@@ -149,7 +149,7 @@ Sarah Jee - 5
 
 Matt Coleman - 1/2
 
-Jemin Shin - 8
+Jemin Shin - 5
 
 Nathan Adams - 1
 
@@ -187,8 +187,8 @@ Sarah Jee - 3
 
 Matt Coleman - 5
 
-Jemin Shin -  
-5
+Jemin Shin -  5
+
 Nathan Adams - 2
 
 **Actual:** 
@@ -210,5 +210,5 @@ Jemin Shin - 1/2
 
 Nathan Adams - 1
 
-**Actual:** /2
+**Actual:** 
  
