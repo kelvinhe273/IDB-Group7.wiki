@@ -62,7 +62,7 @@ Nathan Adams - 3
 
 
 ### Documentation for the wiki 
-Document 5000 words in our API, mainly focusing on search, SlideDeck and Planning Poker.
+Document 5000 words in our API, mainly focusing on search, SpeakDeck and Planning Poker.
 
 **Guesses:**
 Kelvin He - 3
