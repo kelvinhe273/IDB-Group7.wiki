@@ -134,7 +134,7 @@ Jemin Shin - 1/2
 
 Nathan Adams - 1
 
-**Actual:** /2
+**Actual:** 
  
 
 ### Request information properly from another group’s API 
