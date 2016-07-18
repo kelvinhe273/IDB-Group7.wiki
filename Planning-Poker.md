@@ -7,6 +7,7 @@ We used planning poker to write out all our stories and communicate with one ano
 __Figure out how to get input from search bar__ - Figure how to get the input from the user side in our search bar to our search string handler.
 
 Kelvin He - 2
+
 Saleh Alghusson - 2
 Sarah Jee - 3
 Matt Coleman - 1 
