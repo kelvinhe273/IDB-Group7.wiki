@@ -1,3 +1,6 @@
+We used planning poker to write out all our stories and communicate with one another how long we expect to spend on each story. We also explained our reasoning for the numbers we took and we kept track of how long we actually spent on each issue. Although only one person could manually add the stories on the website, we opened up the adding of stories to everybody in the group. Our goal is to keep the stories small enough so we could work in small iterations. We also discussed any differences in estimations and explained why someone chose a particular amount of time in regards of how difficult it would be to implement a particular story. Our units are in hours.
+
+
 ### Figure out how to get input from search bar 
 Figure how to get the input from the user side in our search bar to our search string handler.
 
