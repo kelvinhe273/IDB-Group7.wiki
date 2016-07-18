@@ -12,4 +12,4 @@
  * [Back End](https://github.com/kelvinhe273/IDB-Group7/wiki/Back-End)
 * [Hosting](https://github.com/kelvinhe273/IDB-Group7/wiki/Hosting)
 * [Testing Environment](https://github.com/kelvinhe273/IDB-Group7/wiki/Testing)
-* [Other] (https://github.com/kelvinhe273/IDB-Group7/wiki/Planning-Poker)
+* [Other] (https://github.com/kelvinhe273/IDB-Group7/wiki/Other)
