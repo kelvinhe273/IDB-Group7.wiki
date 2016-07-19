@@ -1,5 +1,5 @@
-# Companies
-Companies are individual entities which each have different stock information. The companies model is the main model of our database, because there are many companies within the multiple markets. 
+# Company
+A Company is an individual entity which has different stock information. The company model is the main model of our database, because there are many companies within the multiple markets. 
 
 ## Attributes
 ###Name
@@ -21,7 +21,7 @@ End represents the price at the end of the business day of one share of the comp
 ###Year High
 Year High represents the highest price of the company's stock over the course of a year.
 ###EPS
-EPS represents earnings per share, the portion of comapny's profit allocated to each outstanding share of common stock.
+EPS represents earnings per share, the portion of company's profit allocated to each outstanding share of common stock.
 ###PEG
 PEG represents price/earnings to growth ratio, used to determine stock's value while taking company's earnings growth into account.
 ###Percent Change Fifty
