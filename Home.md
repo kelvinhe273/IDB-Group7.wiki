@@ -3,7 +3,8 @@ Welcome to the Downing Jones Stock Database wiki. Visit our website on [downingj
 This project is built for the University of Texas class 'Software Engineering' (CS 373) in the summer session of 2016. Course is taught by [Glenn Downing](https://www.cs.utexas.edu/users/downing/)
 
 ## Group Name
-IDB-Group 7 (place holder name since we couldn't agree on anything)
+IDB-Group 7 (place holder name since we couldn't agree on another name)
+edit: guess we're sticking with this name
 
 ## Website Name
 The idea of Kelvin, a pun on our beloved instructor's name (Glenn Downing) and the Dow Jones Industrial Average.
