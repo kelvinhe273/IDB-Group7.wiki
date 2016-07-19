@@ -94,13 +94,13 @@ To display the tables for and/or we looped over the values that were passed in t
 
 ## Javascript
 
-We displayed the AND and OR searches on separate tabs. The AND search is the first search displayed. 
+We displayed the AND and OR searches on separate tabs. The AND search is the first search displayed. If the user clicks on the OR tab or back to the AND tab, then the browser will stop to take action for the clicked anchor. It will then get the displaying tab content jQuery selector. Then the tab that has the active class will have its active class removed, and the tab that was clicked will now have an active class added to it. The previous tab's content will be hidden, and the the tab that was clicked will now be active and display its content.
 
     <script>
     $(document).ready(function() {
         $('.nav-tabs > li > a').click(function(event){
-        event.preventDefault();//stop browser to take action for clicked anchor
-                    
+        event.preventDefault();
+        
         //get displaying tab content jQuery selector
         var active_tab_selector = $('.nav-tabs > li.active > a').attr('href');                  
                     
