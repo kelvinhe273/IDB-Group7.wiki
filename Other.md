@@ -79,45 +79,6 @@ Nathan Adams - 1
 
 **Actual:** 5
 
-
-### Create presentation with Powerpoint / Prezi / Keynote 
-Create a beautiful presentation for assistance in our presentation.
-
-**Guesses:**
-Kelvin He - 3
-
-Saleh Alghusson - 2
-
-Sarah Jee - 3
-
-Matt Coleman - 0
-
-Jemin Shin - 5
-
-Nathan Adams - 3
-
-**Actual:** 
- 
-
-### Prepare 15 min presentation 
-Prepare speaking order and overall presentation with the entire group.
-
-**Guesses:**
-Kelvin He - 1
-
-Saleh Alghusson - 1
-
-Sarah Jee - 3
-
-Matt Coleman - 0
-
-Jemin Shin - 1/2
-
-Nathan Adams - 1
-
-**Actual:** 
-
-
 ### Critique our own website 
 We will analyze our own website and check the pros/cons of it.
 
@@ -212,3 +173,41 @@ Nathan Adams - 1
 
 **Actual:** 
  
+
+### Create presentation with Powerpoint / Prezi / Keynote 
+Create a beautiful presentation for assistance in our presentation.
+
+**Guesses:**
+Kelvin He - 3
+
+Saleh Alghusson - 2
+
+Sarah Jee - 3
+
+Matt Coleman - 0
+
+Jemin Shin - 5
+
+Nathan Adams - 3
+
+**Actual:** 
+ 
+
+### Prepare 15 min presentation 
+Prepare speaking order and overall presentation with the entire group.
+
+**Guesses:**
+Kelvin He - 1
+
+Saleh Alghusson - 1
+
+Sarah Jee - 3
+
+Matt Coleman - 0
+
+Jemin Shin - 1/2
+
+Nathan Adams - 1
+
+**Actual:** 
+
