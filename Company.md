@@ -5,13 +5,13 @@ A Company is an individual entity which has different stock information. The com
 ###Name
 Name is the name of the company.
 ###Symbol
-Symbol is the symbol of the company on the stock exchange.
+Symbol is the symbol of the company on the stock exchange. The standard is diffrent per stock exchange.
 ###Price
 Price represents the current price of one share of the company's stock.
 ###Currency
-Currency represents the currency that the company uses.
+Currency represents the currency that the company handles financial transactions in.
 ###Stock Exchange
-Stock Exchange represents the stock exchange the company is in.
+Stock Exchange represents which stock exchange the companys' shares are traded in.
 ###Percent Change
 Percent Change represents the degree of change over one day for the price of one share of the company's stocks.
 ###Start
@@ -29,5 +29,5 @@ PEG represents price/earnings to growth ratio, used to determine stock's value w
 Volume represents the number of shares traded during a given day.
 ###Average Volume
 Average Volume represents the average number of shares traded in a day.
-###Market Cap
-Market Cap is the market capacity, the total market value of the company's shares.
+###Market Capital
+Market Capital is the market capacity, the total market value of the company's shares.
