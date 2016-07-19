@@ -1,5 +1,5 @@
-# Locations
-Locations is the general location of the stock market exchanges.
+# Location
+Location is the general location of the stock market exchanges.
 
 ## Attributes
 ###Location Name
