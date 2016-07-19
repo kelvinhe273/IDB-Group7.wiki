@@ -18,9 +18,11 @@ For phase 2 of the project, we needed to add pagination to the tables. We import
 </script>
 ```
 
-Also, in this phase we decided to get rid of the use of the jumbotron for each of the team member's bio in the about page. Originally, we had the page formatted as a row with 3 pictures, the next row with 3 jumbotrons containing bios, next row with 3 pictures, and last row with 3 jumbotrons containing bios. When the window size would shrink, all of the jumbotrons would shrink along with it and would end up as skinny long rectangles. Additionally, the same thing would happen on the mobile version of the website because of the smaller screen size. After changing this, when the screen would shrink as well as on the mobile screen, the picture and description of the following team member would be right after the one before it. Now there are only 2 rows with 3 separate columns to display each member's picture and bio. 
+Also, in phase 2 we decided to get rid of the use of the jumbotron for each of the team member's bio in the about page. Originally, we had the page formatted as a row with 3 pictures, the next row with 3 jumbotrons containing bios, next row with 3 pictures, and last row with 3 jumbotrons containing bios. When the window size would shrink, all of the jumbotrons would shrink along with it and would end up as skinny long rectangles. Additionally, the same thing would happen on the mobile version of the website because of the smaller screen size. After changing this, when the screen would shrink as well as on the mobile screen, the picture and description of the following team member would be right after the one before it. Now there are only 2 rows with 3 separate columns to display each member's picture and bio. 
 
 We also got rid of the jumbotrons for each of the model templates. Instead, we used the panel class from BootStrap to create a panel-heading and a table that included all the attributes for that model.
+
+Bootstap has some really good documentation, for table sorting, This[page](https://datatables.net/examples/advanced_init/) was heavily used.
 
 ##HTML Files
 ###Layout.html
@@ -45,18 +47,19 @@ This little trick has saved us tons of code writing and maintenance by centraliz
 Whenever a certain CSS needed to be overruled from what already exists in by layout.html or /static/style.css, the "!important" declaration needs to be appended or else the changes wouldn't be implemented.
 
 ###Dynamically creating pages
-To dynamically fill the tables with all the data scraped, we added code like so:
-
-locations.html:
-```
-<td>{{ location.iso }}</td>
-```
-This would look at our database's table with the name "location" and search for the "iso column and fill the cell with that information.
-
-To iterate over all of the rows, we included the loops to iterate over all the rows in the database to fill the table like so:
-
+To dynamically fill the tables with all the data scraped, a [jinga template loop](http://jinja.pocoo.org/docs/dev/templates/) was written as such:
 ```
 {% for location in locations %}
 html code here
 {% endfor %}
 ```
+
+This is how a looped element is accessed, where ".iso" is an attribute in location:
+```
+<td>{{ location.iso }}</td>
+```
+This line would look at the database's "location" table with the and search for the "iso" column, then return that information.
+
+To iterate over all of the rows, we included the loops to iterate over all the rows in the database to fill the table like so:
+
+
