@@ -40,6 +40,9 @@ html code here
 ```
 This little trick has saved us tons of code writing and maintenance by centralizing many of the stylization options in one place. Since many of these options should be the same for all pages (or most of them on the website). Options like background images and color schemes.
 
+
+Whenever a certain CSS needed to be overruled from what already exists in by layout.html or /static/style.css, the "!important" declaration needs to be appended or else the changes wouldn't be implemented.
+
 To dynamically fill the tables with all the data that we scraped, we added code like so:
 
 locations.html:
@@ -55,5 +58,3 @@ To iterate over all of the rows, we included the loops to iterate over all the r
 html code here
 {% endfor %}
 ```
-
-Whenever we needed certain CSS to be overrule what was already put in by layout.html or /static/style.css, we included "!important" at the end of the CSS declaration to give the rule priority. 
