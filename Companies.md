@@ -30,3 +30,4 @@ Volume represents the number of shares traded during a given day.
 ###Average Volume
 Average Volume represents the average number of shares traded in a day.
 ###Market Cap
+Market Cap is the market capacity, the total market value of the company's shares.
