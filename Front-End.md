@@ -23,6 +23,7 @@ Also, in this phase we decided to get rid of the use of the jumbotron for each o
 We also got rid of the jumbotrons for each of the model templates. Instead, we used the panel class from BootStrap to create a panel-heading and a table that included all the attributes for that model.
 
 ##HTML Files
+###Layout.html
 To condense the amount of code used, all of the layout html code was put into a single html file named [layout.html](https://github.com/kelvinhe273/IDB-Group7/blob/server/FlaskApp/DowningJones/templates/layout.html). This file is then included in all html files (that wish to include it) by having the files structured like this:
 
 Layout.html:
@@ -43,7 +44,8 @@ This little trick has saved us tons of code writing and maintenance by centraliz
 
 Whenever a certain CSS needed to be overruled from what already exists in by layout.html or /static/style.css, the "!important" declaration needs to be appended or else the changes wouldn't be implemented.
 
-To dynamically fill the tables with all the data that we scraped, we added code like so:
+###Dynamically creating pages
+To dynamically fill the tables with all the data scraped, we added code like so:
 
 locations.html:
 ```
