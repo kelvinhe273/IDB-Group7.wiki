@@ -96,7 +96,6 @@ To display the tables for and/or we looped over the values that were passed in t
 
 We displayed the AND and OR searches on separate tabs. The AND search is the first search displayed. 
 
-'''
 <script>
 $(document).ready(function() {
         $('.nav-tabs > li > a').click(function(event){
@@ -123,4 +122,4 @@ $(document).ready(function() {
          });
       });
 </script>
-'''
+
