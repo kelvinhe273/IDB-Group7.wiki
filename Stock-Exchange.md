@@ -1,5 +1,5 @@
-# Stock Exchanges
-Stock exchanges represent the markets where trading occurs. Each exchange has multiple companies within it, which represent the companies that are traded in that market. One location where the exchange is and one currency which is the currency of transaction in the market.
+# Stock Exchange
+Stock exchange represent the markets where trading occurs. Each exchange has multiple companies within it, which represent the companies that are traded in that market. One location where the exchange is and one currency which is the currency of transaction in the market.
 
 ## Attributes
 ###Name
