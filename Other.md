@@ -95,7 +95,7 @@ Jemin Shin - 1/2
 
 Nathan Adams - 1
 
-**Actual:** 
+**Actual:** 1/2
  
 
 ### Request information properly from another group’s API 
@@ -114,7 +114,7 @@ Jemin Shin - 5
 
 Nathan Adams - 1
 
-**Actual:** 
+**Actual:** 1/2
 
 
 ### Figure out how to use D3 
@@ -133,7 +133,7 @@ Jemin Shin - 1
 
 Nathan Adams - 2
 
-**Actual:** 
+**Actual:** 3
 
 
 ### Implement D3 with other group’s API 
@@ -152,7 +152,7 @@ Jemin Shin -  5
 
 Nathan Adams - 2
 
-**Actual:** 
+**Actual:** 2
 
 
 ### Critique other’s website 
@@ -171,7 +171,7 @@ Jemin Shin - 1/2
 
 Nathan Adams - 1
 
-**Actual:** 
+**Actual:** 1/2
  
 
 ### Create presentation with Powerpoint / Prezi / Keynote 
@@ -190,7 +190,7 @@ Jemin Shin - 5
 
 Nathan Adams - 3
 
-**Actual:** 
+**Actual:** 1
  
 
 ### Prepare 15 min presentation 
@@ -209,5 +209,5 @@ Jemin Shin - 1/2
 
 Nathan Adams - 1
 
-**Actual:** 
+**Actual:** 1
 
