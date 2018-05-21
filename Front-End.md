@@ -46,7 +46,7 @@ This little trick has saved us tons of code writing and maintenance by centraliz
 
 Whenever a certain CSS needed to be overruled from what already exists in by layout.html or /static/style.css, the "!important" declaration needs to be appended or else the changes wouldn't be implemented.
 
-###Dynamically creating pages
+### Dynamically creating pages
 To dynamically fill the tables with all the data scraped, a [jinga template loop](http://jinja.pocoo.org/docs/dev/templates/) was written as such:
 ```
 {% for location in locations %}
