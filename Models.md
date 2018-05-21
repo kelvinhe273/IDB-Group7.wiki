@@ -10,3 +10,5 @@ And a Many-One relationship between:
 * Company-Currency 
 * Company-Stock_Exchange 
 * Company-Location
+
+![](https://raw.githubusercontent.com/qirh/jones/master/UML.png)
